@@ -9,21 +9,40 @@
   },
   "env": {
     "browser": true,
-    "es2021": true,
-    "node": true
+    "node": true,
+    "es2021": true
   },
   "extends": [
     "eslint:recommended",
     "plugin:react/recommended",
     "plugin:react-hooks/recommended",
+    "plugin:security/recommended",
+    "plugin:prettier/recommended",
     "next/core-web-vitals"
   ],
-  "plugins": ["react", "react-hooks"],
+  "plugins": [
+    "react",
+    "react-hooks",
+    "security",
+    "prettier"
+  ],
   "rules": {
+    "prettier/prettier": [
+      "error",
+      {
+        "singleQuote": true,
+        "semi": true,
+        "trailingComma": "es5",
+        "tabWidth": 2,
+        "printWidth": 100,
+        "arrowParens": "always"
+      }
+    ],
     "react/react-in-jsx-scope": "off",
     "react/prop-types": "off",
-    "no-unused-vars": ["warn", { "argsIgnorePattern": "^_" }],
-    "no-console": ["warn", { "allow": ["warn", "error"] }]
+    "no-unused-vars": ["error", { "argsIgnorePattern": "^_" }],
+    "no-console": ["warn", { "allow": ["warn", "error"] }],
+    "security/detect-object-injection": "off"
   },
   "settings": {
     "react": {
