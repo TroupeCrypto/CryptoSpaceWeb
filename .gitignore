@@ -1,3 +1,7 @@
+# =========================
+# 🚀 CryptoSpaceWeb .gitignore (Deluxe)
+# =========================
+
 # Dependencies
 /node_modules
 
@@ -13,21 +17,33 @@ yarn-error.log*
 pnpm-debug.log*
 *.log
 
-# OS files
-.DS_Store
-Thumbs.db
-
-# Testing
+# Testing coverage
 /coverage
 
-# Env files
+# Environment files (sensitive)
 .env
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
-# Editor settings
+# Editor & IDE configs
 .vscode/
 .idea/
 *.swp
+
+# Prisma (auto-generated client)
+prisma/generated/
+
+# Config overrides (if shipped as JS)
+*.config.js
+*.config.cjs
+*.config.mjs
+
+# Docker & deployment
+Dockerfile
+.dockerignore
+
+# System files
+.DS_Store
+Thumbs.db
