@@ -1,0 +1,39 @@
+# .editorconfig - Deluxe Edition for CryptoSpaceWeb
+# Ensures consistent formatting across all environments and editors
+
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Markdown files: keep trailing spaces (for line breaks)
+[*.md]
+trim_trailing_whitespace = false
+
+# JSON, YAML, and config files: strict 2-space indentation
+[*.{json,yml,yaml}]
+indent_size = 2
+
+# JavaScript and JSX files
+[*.{js,jsx}]
+indent_style = space
+indent_size = 2
+
+# CSS and SCSS files
+[*.{css,scss}]
+indent_style = space
+indent_size = 2
+
+# Prisma schema files
+[*.prisma]
+indent_style = space
+indent_size = 2
+
+# Gitignore and dotfiles
+[.*ignore]
+insert_final_newline = true
