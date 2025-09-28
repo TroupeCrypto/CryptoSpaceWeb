@@ -16,6 +16,7 @@
     "eslint:recommended",
     "plugin:react/recommended",
     "plugin:react-hooks/recommended",
+    "plugin:jsx-a11y/recommended",
     "plugin:security/recommended",
     "plugin:prettier/recommended",
     "next/core-web-vitals"
@@ -23,8 +24,10 @@
   "plugins": [
     "react",
     "react-hooks",
+    "jsx-a11y",
     "security",
-    "prettier"
+    "prettier",
+    "import"
   ],
   "rules": {
     "prettier/prettier": [
@@ -42,7 +45,16 @@
     "react/prop-types": "off",
     "no-unused-vars": ["error", { "argsIgnorePattern": "^_" }],
     "no-console": ["warn", { "allow": ["warn", "error"] }],
-    "security/detect-object-injection": "off"
+    "security/detect-object-injection": "off",
+    "import/order": [
+      "warn",
+      {
+        "groups": ["builtin", "external", "internal", "parent", "sibling", "index"],
+        "newlines-between": "always"
+      }
+    ],
+    "jsx-a11y/anchor-is-valid": "warn",
+    "jsx-a11y/alt-text": "warn"
   },
   "settings": {
     "react": {
