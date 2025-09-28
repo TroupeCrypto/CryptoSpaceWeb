@@ -1,2 +1,0 @@
-Placeholder to keep /app folder in GitHub.
-Rename this file to `.gitkeep` after upload.
