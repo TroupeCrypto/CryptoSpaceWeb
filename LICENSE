@@ -6,44 +6,53 @@ NOTICE: This work is protected under U.S. Copyright Law (Title 17) upon creation
 
 ---
 
-### 1. Grant of Rights
-Permission is granted to any individual to **use, view, and study** this code for **personal, educational, research, or community purposes only**.  
+## 1. Grant of Rights
+Subject to the terms below, individuals are granted permission to:  
+- Use, view, and study the codebase.  
+- Share code snippets or examples for **personal, educational, research, or community purposes**.  
+
+This grant is **non-exclusive, non-transferable, and revocable** upon violation of the license.  
 
 ---
 
-### 2. Restrictions
-- **Non-Commercial Use Only**:  
-  Commercial use of this project is **strictly prohibited** without **explicit written agreement** from Gregg Leidy Jr. (ZIG ZAG / GLJ), except where otherwise authorized in writing by Troupe Inc.  
+## 2. Restrictions
+The following activities are **strictly prohibited** without explicit written agreement from the License Holder (**Gregg Leidy Jr. / ZIG ZAG / GLJ**):  
 
-- **Paid / Subscription Services**:  
-  Any code tied to **paid, premium, or subscription-based features** provided by Troupe Inc. is **not covered by this license**. Such code may not be modified, duplicated, redistributed, or reverse-engineered.  
-
-- **Derivative Works**:  
-  You may create modifications for non-commercial personal or educational use, but:  
-  - Modified versions must clearly acknowledge the original creator (**Gregg Leidy Jr. / ZIG ZAG / GLJ**).  
-  - They may **not** be sold, sublicensed, or distributed for commercial gain.  
-
-- **Redistribution & Forks**:  
-  Contributions, pull requests, or forks are **not permitted** unless explicitly agreed to in writing by the License Holder. Unauthorized use will be treated as a violation of this license.  
+- **Commercial Use**: Any for-profit application, redistribution, or monetization of this project.  
+- **Paid / Subscription Services**: Use of code tied to **premium or subscription features** of Troupe Inc. projects.  
+- **Redistribution & Forking**: Forking, cloning, or redistribution of the repository, except as explicitly authorized.  
+- **Derivative Works**: While personal modifications are allowed, derivative projects must:  
+  - Clearly credit the original creator.  
+  - Remain non-commercial.  
+  - Not be sublicensed, resold, or disguised as original work.  
 
 ---
 
-### 3. Ownership
-All intellectual property rights remain with **Gregg Leidy Jr. (ZIG ZAG / GLJ)** and are licensed to **Troupe Inc.** for collaborative use.  
+## 3. Ownership
+- All intellectual property remains with **Gregg Leidy Jr. (ZIG ZAG / GLJ)**.  
+- Troupe Inc. is granted a **collaborative license** for project operations and community distribution.  
+- No ownership or IP rights are transferred by use of this code.  
 
 ---
 
-### 4. Jurisdiction
-This license shall be governed by and interpreted under the laws of the **State of New Jersey, United States of America**.  
+## 4. Enforcement & Jurisdiction
+- This license is governed by and interpreted under the laws of the **State of New Jersey, USA**.  
+- Violations will result in revocation of rights and potential legal action.  
 
 ---
 
-### 5. Disclaimer
-This software is provided **“AS IS,” without warranty of any kind**. The creator and Troupe Inc. assume no liability for damages arising from its use.  
+## 5. Warranty Disclaimer
+The software is provided **“AS IS,” without warranty of any kind**.  
+The creator and Troupe Inc. disclaim any liability for damages, direct or indirect, resulting from use of the code.  
 
 ---
 
-### 6. Contact
-For permissions, licensing, or questions:  
+## 6. Contact & Permissions
+For inquiries, licensing, or permissions:  
 - **Gregg Leidy Jr. (ZIG ZAG / GLJ)**  
 - Email: troupeincbiz@gmail.com / ZigZagTroupe@gmail.com  
+
+---
+
+## 7. Evolution Notice
+The **CryptoSpaceWeb project** is an evolving codebase. This license may be updated in future versions (v1.2, v1.3, etc.) to reflect expanded scope, integrations, or new protections. Updates will not retroactively invalidate rights properly granted under this version.  
