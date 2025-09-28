@@ -1,1 +1,45 @@
-Licensed to Troupe Inc. under custom non-commercial license terms.
+Troupe Collaborative Non-Commercial License v1.1 (TL-NC-1.1)
+© 2025 Gregg Leidy Jr. (Troupe Inc. / TroupeCrypto). All rights reserved.
+
+Contact:
+  Gregg Leidy Jr. — troupeincbiz@gmail.com  /  ZigZagTroupe@gmail.com
+
+1) Definitions
+   “Project” means the source code, assets, documentation, and other files in this repository.
+   “You” means the individual or entity exercising permissions under this License.
+   “Non-Commercial” means not primarily intended for or directed toward commercial advantage or monetary compensation.
+
+2) Grant of Permission (Non-Commercial)
+   Subject to the terms below, You may, for Non-Commercial purposes only:
+   • use, run, and display the Project;
+   • reproduce and distribute the Project in unmodified or modified form;
+   • create and use derivative works.
+
+3) Conditions
+   a) Attribution: You must keep this license text and copyright notice in all copies and substantial portions of the Project and any derivatives.  
+   b) Notice of Changes: If You modify the Project, You must state clearly that You have made changes and describe them in a NOTICE or README.  
+   c) Non-Commercial Only: You may not use the Project or derivatives for commercial purposes without prior written permission from the copyright holder.  
+   d) No Misrepresentation: Do not suggest Your use is endorsed by, affiliated with, or created by the copyright holder unless expressly permitted.
+
+4) Redistribution
+   Source or binary redistributions must include this license and copyright notice. If redistributed in binary form, provide a copy of this license in documentation or an about box.
+
+5) Prohibited Uses (without written permission)
+   • Sale, licensing, or monetization of the Project or derivatives.  
+   • Offering the Project as-a-service or as part of a paid product.  
+   • Use of names, logos, or trademarks of the copyright holder.  
+   • Training machine-learning models on the code or assets, or creating datasets from them.
+
+6) Contributions
+   By submitting a contribution, You represent You have the right to do so and license Your contribution to the Project under TL-NC-1.1. You retain copyright in Your contributions.
+
+7) No Warranty
+   THE PROJECT IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE PROJECT OR THE USE OR OTHER DEALINGS IN THE PROJECT.
+
+8) Termination
+   This License terminates automatically if You breach its terms. Rights may be reinstated at the copyright holder’s discretion upon curing the breach.
+
+9) Commercial Licensing
+   For commercial use, resale, SaaS, or any use prohibited above, contact: troupeincbiz@gmail.com or ZigZagTroupe@gmail.com.
+
+License version: TL-NC-1.1 • 2025-09-28
