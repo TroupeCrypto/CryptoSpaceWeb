@@ -1,3 +1,4 @@
+import CoinTicker from "../components/global/CoinTicker";
 import HeroSection from "../components/homepage/HeroSection";
 import CompanyInfoSection from "../components/homepage/CompanyInfoSection";
 import RoadmapSection from "../components/homepage/RoadmapSection";
@@ -24,8 +25,19 @@ import TransactionTracker from "../components/homepage/TransactionTracker";
 export default function HomePage() {
   return (
     <main>
-      <AnimatedBackground />
+      {/* TRC Live Ticker */}
+      <CoinTicker />
+
+      {/* Hero Section */}
       <HeroSection />
+
+      {/* Signup Section */}
+      <SignupForm />
+
+      {/* Updates Section */}
+      <UpdatesSection />
+      
+      <AnimatedBackground />
       <CompanyInfoSection />
       <RoadmapSection />
       <PortfolioSection />
@@ -35,11 +47,9 @@ export default function HomePage() {
       <PolicySection />
       <CompanyPolicySection />
       <SocialMediaSection />
-      <UpdatesSection />
       <ValidationsSection />
       <TroupeIncSection />
       <ZigZagSection />
-      <SignupForm />
       <CoinStats />
       <LiveCryptospaceTracker />
       <CryptospaceTracker />
