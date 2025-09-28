@@ -26,3 +26,19 @@ pnpm-debug.log*
 .vscode/
 .idea/
 *.swp
+
+# Ignore Prisma generated client (auto-generated files)
+prisma/generated/
+
+# Ignore config overrides (sometimes lint configs are shipped as JS)
+*.config.js
+*.config.cjs
+*.config.mjs
+
+# Ignore Docker + deployment stuff
+Dockerfile
+.dockerignore
+
+# Ignore MacOS / system junk
+.DS_Store
+Thumbs.db
