@@ -1,15 +1,18 @@
 # Dependencies
-node_modules/
+node_modules
 
 # Build output
-.next/
-out/
-dist/
+.next
+out
+dist
 
-# Testing
-coverage/
+# Logs
+*.log
 
-# Local env files
+# Coverage directory
+coverage
+
+# Env files
 .env
 .env.local
 .env.development.local
@@ -17,5 +20,6 @@ coverage/
 .env.production.local
 
 # Misc
-*.log
-.DS_Store
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
