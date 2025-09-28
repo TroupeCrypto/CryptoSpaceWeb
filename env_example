@@ -1,0 +1,12 @@
+# Database
+DATABASE_URL=postgresql://username:password@localhost:5432/dbname
+
+# Vercel
+VERCEL_TOKEN=your-token-here
+VERCEL_ORG_ID=your-org-id-here
+VERCEL_PROJECT_ID=your-project-id-here
+
+# App
+NEXT_PUBLIC_APP_NAME=TroupeCryptoSpace
+NEXTAUTH_SECRET=your-secret-here
+NEXTAUTH_URL=http://localhost:3000
