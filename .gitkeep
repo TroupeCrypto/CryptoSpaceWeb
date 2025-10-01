@@ -1,0 +1,12 @@
+# =========================
+# 🚀 CryptoSpaceWeb .gitkeep
+# =========================
+# Purpose:
+#   - Ensures Git tracks this root-level directory as a reference.
+#   - Serves as a placeholder marker for incomplete or pending updates.
+#   - Subfolder .gitkeep files may be removed once those directories
+#     contain actual project files.
+#
+# Notes:
+#   - Safe to leave here permanently as a reference file.
+#   - Has no impact on build, deployment, or runtime behavior.

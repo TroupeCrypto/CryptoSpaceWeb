@@ -1,0 +1,44 @@
+# Ignore build output
+.next/
+out/
+dist/
+
+# Ignore dependencies
+node_modules/
+
+# Ignore testing coverage
+coverage/
+
+# Ignore environment files
+*.env
+*.env.local
+*.env.development.local
+*.env.test.local
+*.env.production.local
+
+# Ignore logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Ignore editor configs
+.vscode/
+.idea/
+*.swp
+
+# Ignore Prisma generated client (auto-generated files)
+prisma/generated/
+
+# Ignore config overrides (sometimes lint configs are shipped as JS)
+*.config.js
+*.config.cjs
+*.config.mjs
+
+# Ignore Docker + deployment stuff
+Dockerfile
+.dockerignore
+
+# Ignore MacOS / system junk
+.DS_Store
+Thumbs.db
