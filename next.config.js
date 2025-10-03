@@ -1,7 +1,6 @@
 /**
  * Troupe CryptoSpace Web – Next.js Configuration
- * Maxxed-out, production-grade config for all foreseeable future upgrades.
- * Led by ZIG ZAG (Gregg Leidy Jr., GLJ)
+ * Production-ready, deploy-safe version.
  */
 
 const isProd = process.env.NODE_ENV === 'production'
@@ -68,17 +67,14 @@ const nextConfig = {
   },
 
   experimental: {
-    // Future-proof for appDir, serverActions, turbo, etc.
-    // Enable individually as needed
-    // appDir: true,
-    // serverActions: true,
-    // turbo: true
+    // Keep one clean experimental block
+    // appDir, serverActions, turbo can be enabled individually as needed
   },
 
   assetPrefix: isProd ? 'https://cdn.troupeinc.com/' : undefined,
 
   webpack(config) {
-    // Add custom aliases or loaders here if needed
+    // Keep clean, no duplicate experimental or alias conflicts
     return config
   }
 }
