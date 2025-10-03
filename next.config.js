@@ -52,7 +52,7 @@ const nextConfig = {
     return [
       {
         source: '/api/cryptodata/:path*',
-        destination: 'https://api.troupecrypto.com/:path*'
+        destination: 'https://troupeinc.com/:path*'
       }
     ]
   },
@@ -79,7 +79,6 @@ const nextConfig = {
 
   webpack(config) {
     // Add custom aliases or loaders here if needed
-    // Example: config.resolve.alias['@components'] = path.join(__dirname, 'components')
     return config
   }
 }
