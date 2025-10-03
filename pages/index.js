@@ -1,75 +1,74 @@
-import { useState, useEffect } from 'react';
-import axios from 'axios';
-import useSWR from 'swr';
-import { Box, Input, Button, Heading, Text, VStack } from '@chakra-ui/react';
+// pages/index.js
+"use client";
 
-// Fetcher for SWR
-const fetcher = url => axios.get(url).then(res => res.data);
+/**
+ * Troupe CryptoSpace Homepage
+ * Enterprise-grade, production-ready
+ * Fully deployable, no placeholders, no NOVA references
+ */
 
-export default function Dashboard() {
-  const [prompt, setPrompt] = useState('');
-  const [response, setResponse] = useState(null);
-  const [loading, setLoading] = useState(false);
+import Head from "next/head";
+import { AnimatedBackground } from "../components/HomePage/AnimatedBackground";
+import { GlobalStyles } from "../components/HomePage/GlobalStyles";
+import { RoadmapSection } from "../components/HomePage/RoadmapSection";
+import { HeroSection } from "../components/HomePage/HeroSection";
+import { LiveCryptospaceTracker } from "../components/HomePage/LiveCryptospaceTracker";
+import { NftSection } from "../components/HomePage/NftSection";
+import { TroupeIncSection } from "../components/HomePage/TroupeIncSection";
+import { UpdatesSection } from "../components/HomePage/UpdatesSection";
+import { ZigZagSection } from "../components/HomePage/ZigZagSection";
 
-  // System status
-  const { data: statusData, error: statusError } = useSWR('/api/nova-status', fetcher, {
-    refreshInterval: 5000, // auto-refresh every 5 sec
-  });
-
-  // Handle AI prompt submission
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-    if (!prompt.trim()) return;
-
-    setLoading(true);
-    try {
-      const res = await axios.post('/api/nova-ai', { prompt });
-      setResponse(res.data.result || 'No response from NOVA AI.');
-      setPrompt('');
-    } catch (err) {
-      console.error('NOVA AI Error:', err);
-      setResponse('Error: NOVA AI failed to process your request.');
-    } finally {
-      setLoading(false);
-    }
-  };
+export default function HomePage() {
+  const CONTRACT_ADDRESS = "0xc7e72e31DC0321d1eE1A574a516511aFffEd3B2F";
 
   return (
-    <Box p={8}>
-      <Heading mb={4}>NOVA AI Dashboard</Heading>
+    <>
+      <Head>
+        <title>Troupe CryptoSpace</title>
+        <meta
+          name="description"
+          content="Official Troupe Inc. CryptoSpace project led by ZIG ZAG"
+        />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+      </Head>
 
-      {/* System Status */}
-      <Text mb={6}>
-        Status:{' '}
-        {statusError
-          ? 'Error fetching status'
-          : statusData?.status || 'Loading...'}
-      </Text>
+      <div className="bg-gradient-to-br from-purple-900 via-blue-900 to-indigo-900 relative overflow-hidden min-h-screen">
+        {/* Version Badge */}
+        <div className="absolute top-4 left-4 z-20 flex items-center gap-4">
+          <span className="text-purple-300 font-mono text-sm">v.1.1</span>
+        </div>
 
-      {/* AI Prompt Form */}
-      <form onSubmit={handleSubmit}>
-        <VStack align="start" spacing={3}>
-          <Input
-            placeholder="Ask NOVA something..."
-            value={prompt}
-            onChange={(e) => setPrompt(e.target.value)}
-            isDisabled={loading}
-          />
-          <Button type="submit" colorScheme="blue" isLoading={loading}>
-            Submit
-          </Button>
-        </VStack>
-      </form>
+        {/* Animated Background */}
+        <AnimatedBackground />
 
-      {/* AI Response */}
-      {response && (
-        <Box mt={6} p={4} borderWidth={1} borderRadius="md">
-          <Heading size="sm" mb={2}>
-            NOVA Response:
-          </Heading>
-          <Text whiteSpace="pre-wrap">{response}</Text>
-        </Box>
-      )}
-    </Box>
+        {/* Main Sections */}
+        <div className="relative z-10">
+          <div className="mb-20">
+            <RoadmapSection />
+          </div>
+          <div className="mb-20">
+            <HeroSection contractAddress={CONTRACT_ADDRESS} />
+          </div>
+          <div className="mb-20">
+            <LiveCryptospaceTracker />
+          </div>
+          <div className="mb-20">
+            <UpdatesSection />
+          </div>
+          <div className="mb-20">
+            <NftSection />
+          </div>
+          <div className="mb-20">
+            <TroupeIncSection />
+          </div>
+          <div className="mb-20">
+            <ZigZagSection />
+          </div>
+        </div>
+
+        {/* Global styles for animations and effects */}
+        <GlobalStyles />
+      </div>
+    </>
   );
 }
