@@ -8,15 +8,15 @@
  */
 
 import Head from "next/head";
-import { AnimatedBackground } from "../components/HomePage/AnimatedBackground";
-import { GlobalStyles } from "../components/HomePage/GlobalStyles";
-import { RoadmapSection } from "../components/HomePage/RoadmapSection";
-import { HeroSection } from "../components/HomePage/HeroSection";
-import { LiveCryptospaceTracker } from "../components/HomePage/LiveCryptospaceTracker";
-import { NftSection } from "../components/HomePage/NftSection";
-import { TroupeIncSection } from "../components/HomePage/TroupeIncSection";
-import { UpdatesSection } from "../components/HomePage/UpdatesSection";
-import { ZigZagSection } from "../components/HomePage/ZigZagSection";
+import { AnimatedBackground } from "../components/AnimatedBackground";
+import { GlobalStyles } from "../components/GlobalStyles";
+import { RoadmapSection } from "../components/homepage/RoadmapSection";
+import { HeroSection } from "../components/homepage/HeroSection";
+import { CryptospaceTracker } from "../components/homepage/CryptospaceTracker";
+import { NftSection } from "../components/homepage/NftSection";
+import { TroupeIncSection } from "../components/homepage/TroupeIncSection";
+import { UpdatesSection } from "../components/homepage/UpdatesSection";
+import { ZigZagSection } from "../components/homepage/ZigZagSection";
 
 export default function HomePage() {
   const CONTRACT_ADDRESS = "0xc7e72e31DC0321d1eE1A574a516511aFffEd3B2F";
@@ -50,7 +50,7 @@ export default function HomePage() {
             <HeroSection contractAddress={CONTRACT_ADDRESS} />
           </div>
           <div className="mb-20">
-            <LiveCryptospaceTracker />
+            <CryptospaceTracker />
           </div>
           <div className="mb-20">
             <UpdatesSection />
